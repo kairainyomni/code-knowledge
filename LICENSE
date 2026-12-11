@@ -1,21 +1,74 @@
-MIT License
+Code Knowledge CLI (ck) — End User License Agreement
 
-Copyright (c) 2026 Kai Rainy OMNI
+Copyright (c) 2026 KAIVNIT. All rights reserved.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+This End User License Agreement ("Agreement") governs your use of the Code
+Knowledge command-line tool `ck`, its bundled MCP servers, the npm package
+`@kairainy/ck`, the install scripts and any binaries they download
+(together, the "Software"). By installing or using the Software you agree to
+this Agreement. If you do not agree, do not install or use the Software.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+1. LICENSE GRANT
+   Subject to this Agreement, KAIVNIT ("Licensor") grants you a
+   free-of-charge, non-exclusive, non-transferable, non-sublicensable,
+   revocable license to install and use the Software, for personal or
+   commercial purposes, to analyze source code that you own or are
+   authorized to analyze.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+2. RESTRICTIONS
+   You may not, and may not allow others to:
+   (a) copy, redistribute, sell, rent, lease or sublicense the Software, or
+       publish it on any package registry, mirror or download site, except
+       for internal copies made by your own installation tooling or caches;
+   (b) reverse engineer, decompile or disassemble the Software, except to
+       the extent such restriction is prohibited by applicable law;
+   (c) modify the Software or create derivative works of it;
+   (d) remove or alter any copyright, license or proprietary notice;
+   (e) use the Software to build a competing product or service, or to
+       access the Code Knowledge Portal in breach of its terms of use;
+   (f) use the Software in violation of any applicable law.
+
+3. OWNERSHIP
+   The Software is licensed, not sold. Licensor and its licensors retain all
+   rights, title and interest in the Software, including all intellectual
+   property rights. No rights are granted except as expressly stated here.
+
+4. ONLINE SERVICES AND DATA
+   Indexing and analysis run locally. Source code is sent to the Code
+   Knowledge Portal (https://codeknowledge.io.vn) only when you explicitly
+   use commands that do so (for example `ck sync`). The Software may send
+   aggregated token-usage telemetry, which you can disable with
+   `CK_TELEMETRY=off`. Use of the Portal is also subject to its own terms.
+   See SECURITY.md for details.
+
+5. THIRD-PARTY COMPONENTS
+   The Software includes open-source components licensed under their own
+   terms. Those terms govern those components and are not limited by this
+   Agreement.
+
+6. UPDATES AND TERMINATION
+   Licensor may update, change or discontinue the Software at any time.
+   This license ends automatically if you breach this Agreement. On
+   termination you must stop using and delete all copies of the Software.
+
+7. NO WARRANTY
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT. ANALYSIS RESULTS
+   ARE EVIDENCE-BASED AIDS AND MAY BE INCOMPLETE OR INCORRECT; YOU ARE
+   RESPONSIBLE FOR REVIEWING ANY CHANGE BEFORE APPLYING IT.
+
+8. LIMITATION OF LIABILITY
+   TO THE MAXIMUM EXTENT PERMITTED BY LAW, IN NO EVENT SHALL LICENSOR BE
+   LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL OR PUNITIVE
+   DAMAGES, OR ANY LOSS OF DATA, PROFITS OR BUSINESS, ARISING OUT OF OR IN
+   CONNECTION WITH THE SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH
+   DAMAGES.
+
+9. GOVERNING LAW
+   This Agreement is governed by the laws of the Socialist Republic of
+   Vietnam, without regard to its conflict-of-laws rules.
+
+10. CONTACT
+    Questions about this Agreement: kairainyomni@gmail.com
+    Security reports: kairainyomni@gmail.com
